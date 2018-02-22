@@ -1,4 +1,4 @@
-- [Introduction](./Introduction.md)
-- [The Basics](./The-Basics.md)
-- [Your First Program](./First-Program.md)
-- [C Interoperability](./C-Interoperability.md)
+- [Introduction](https://github.com/vsl-lang/VSL/wiki/Introduction)
+- [The Basics](https://github.com/vsl-lang/VSL/wiki/The-Basics)
+- [Your First Program](https://github.com/vsl-lang/VSL/wiki/First-Program)
+- [C Interoperability](https://github.com/vsl-lang/VSL/wiki/C-Interoperability)
