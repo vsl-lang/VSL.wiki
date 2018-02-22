@@ -1,5 +1,3 @@
-## Your First Program
-
 Getting started in VSL is easy. Unlike Java or C, you do not need to import libraries or write long boilerplate code to do something simple. Let's take a look at the classic "Hello, World!" program:
 
 ```swift
