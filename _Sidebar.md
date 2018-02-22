@@ -1,3 +1,4 @@
 - [Introduction](./Introduction.md)
 - [The Basics](./The-Basics.md)
 - [Your First Program](./First-Program.md)
+- [C Interoperability](./C-Interoperability.md)
