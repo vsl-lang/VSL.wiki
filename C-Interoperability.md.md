@@ -8,17 +8,50 @@ func puts(cstring: CString) external(puts);
 ### Pointers
 Pointers are a special class which are not objects and seamlessly compile to C-pointers. This said, they do use generic-syntax, specifically to specify a pointer of a type `T`, you use `Pointer<T>`. An example of a pointer to an integer:
 
-```
+```swift
 let intPtr: Pointer<Int>
 ```
 
 The `Pointer` class can be subclassed however it does not support dynamic dispatch by design. To obtain a pointer to an existing value, `Pointer` offers a constructor, `Pointer<T>(to: T)`:
 
-```
+```swift
 let intPtr = Pointer<Int>(to: 1)
 ```
 
-Pointers **do not** 
+Pointers are **unsafe** and you must explicitly manage the memory of the contained objects. Additionally, if you used an externally managed reference, be aware that VSL may clean the referenced section of memory. To avoid, this, you may want to unqualified the variable from automatic memory management:
+
+```swift
+@unmanaged let myAnimal = Animal()
+let int = Pointer<Animal>(to: 1)
+```
+
+In the above case the `@unmanaged` annotation is redundant however it may be necessary in more complex cases. Pointers **do not** qualify for automatic memory management.  
+
+#### Managing Memory Allocations
+You can manage memory allocations using `Pointer<T>(alloc: Int)` and `Pointer<T>#free()`. Generally these functions will use the system `malloc`/`free`. 
+
+> **Tip:** If you wish to interact with VSL types from a C-library see the vsl/native.h subsection
+
+To allocate a sequence of memory use:
+
+```swift
+Pointer<T>(alloc count: UInt)
+```
+
+The `alloc count` parameter determines the amount of consecutive spots in memory of size `T` should be allocated. Roughly equivalent to the C call:
+
+```c
+(T*) malloc(sizeof(T) * count)
+```
+
+To free the returned reference, use:
+
+```swift
+myPointer.free()
+```
+
+> **Warning:** If `myPointer` does _not_ refer to a section of memory allocated using VSL, expect runtime errors.
+> Managing memory is an unsafe operation and VSL assumes you know what you are doing when using pointer types.
 
 ### Byte Sequences
 In C you often denote byte sequences using `char*` (for strings). VSL has a byte-sequence literal. All characters inside the byte-sequence literal are literally inserted inside the binary and you can obtain a pointer to this sequence. The length is not stored and you must manually specify a null-terminator if appropriate. The syntax for a byte-sequence is:
