@@ -64,10 +64,7 @@ puts(`Hello, World!\x0A\x00`)
 ```js
 let byteSequence: ByteSequence = `Hello, World!\x0A\x00`
 let pointer = Pointer<UInt8>::byteSequence
-
-while let char = pointer.dereference(), char != 0 {
-    puts(Pointer<UInt8>(to: char))
-}
+print("First character byte sequence is #{pointer.dereference()}")
 ```
 
 There is no difference if an external C-function is declared with `Pointer<UInt8>` or `ByteSequence` however these will not be implicitly converted. It is recommended that external functions accepting strings have `ByteSequence` used as the param type. 
