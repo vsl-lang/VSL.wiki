@@ -1,4 +1,8 @@
-- [Introduction](https://github.com/vsl-lang/VSL/wiki/Introduction)
-- [The Basics](https://github.com/vsl-lang/VSL/wiki/The-Basics)
-- [Your First Program](https://github.com/vsl-lang/VSL/wiki/First-Program)
-- [C Interoperability](https://github.com/vsl-lang/VSL/wiki/C-Interoperability)
+- **[Introduction](https://github.com/vsl-lang/VSL/wiki/Introduction)**
+- **[The Basics](https://github.com/vsl-lang/VSL/wiki/The-Basics)**
+- **[Your First Program](https://github.com/vsl-lang/VSL/wiki/First-Program)**
+- **Features**
+  - [Functions](https://github.com/vsl-lang/VSL/wiki/Functions)
+- **Advanced Details**
+  - [Entry Points](https://github.com/vsl-lang/VSL/wiki/Entry-Points)
+- **[C Interoperability](https://github.com/vsl-lang/VSL/wiki/C-Interoperability)**
