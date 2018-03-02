@@ -3,6 +3,7 @@
 - **[Your First Program](https://github.com/vsl-lang/VSL/wiki/First-Program)**
 - **Features**
   - [Functions](https://github.com/vsl-lang/VSL/wiki/Functions)
+  - [Annotations](https://github.com/vsl-lang/VSL/wiki/Annotations)
 - **Advanced Details**
   - [Entry Points](https://github.com/vsl-lang/VSL/wiki/Entry-Points)
 - **[C Interoperability](https://github.com/vsl-lang/VSL/wiki/C-Interoperability)**
