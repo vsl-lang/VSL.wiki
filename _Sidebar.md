@@ -1,4 +1,5 @@
 - **[Introduction](https://github.com/vsl-lang/VSL/wiki/Introduction)**
+- **[Installation](https://github.com/vsl-lang/VSL/wiki/Installation)**
 - **[The Basics](https://github.com/vsl-lang/VSL/wiki/The-Basics)**
 - **[Your First Program](https://github.com/vsl-lang/VSL/wiki/First-Program)**
 - **Features**
