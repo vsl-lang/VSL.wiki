@@ -1,6 +1,6 @@
 VSL is a new programming language deriving inspiration and features from existing popular languages such as Swift, JavaScript, C, and Java. This means you might find some parts of VSL familiar and other parts new.
 
-VSL has various standard data types, this include `Bool`, `Int`, `Double`, `String`, and more. If you come from a C background, all primitive data types are seamless from their C counterparts. VSL is compatible with the C calling convention meaning you can use a C header file with VSL and directly link your C programs to VSL.
+VSL has various standard data types, this include `Bool`, `Int`, `Double`, `String`, and more. If you come from a C background, all primitive data types are seamless from their C counterparts (except for String, more on that in the 'C Interoperability' section). VSL is compatible with the C calling convention meaning you can use a C header file with VSL and directly link your C programs to VSL.
 
 VSL is a statically typed language. This means that VSL will make sure that you don't attempt to add two `Animal`s together or make an `Int` bark. That said, VSL is a modern language and uses _type inference_ to determine what type a variable must be when you write an expression. An example is:
 
