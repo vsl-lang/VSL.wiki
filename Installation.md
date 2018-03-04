@@ -9,6 +9,11 @@ For WebAssembly support, you must have:
  - Binaryen (https://github.com/WebAssembly/binaryen)
 
 ## Easy Install from NPM
+The easiest way to install VSL is using:
+
+```bash
+$ npm i -g vsl
+```
 
 ### NPM Installation Help
 
