@@ -3,6 +3,7 @@ VSL is can range from easy to install to more difficult depending on your OS. Yo
  - Node.js >= 6.11
  - LLVM >= 4.0 (packages include `llvm`, `llvm-devel`, `llvm-static`
  - Any linker/C toolchain (often `ld`)
+ - CMake >= 3.0
 
 For WebAssembly support, you must have:
 
@@ -35,6 +36,9 @@ and then install using:
 $ NODE_PATH=$(npm config get prefix)/lib/node_modules CMAKE_LIBRARY_PATH=$(node -e "require('nan')") npm i -g vsl
 ```
 
+#### "There is no Visual C++ compiler installed. Install Visual C++ Build Toolset or Visual Studio."
+Update your CMake to the latest version. Specifically 3.x
+
 ## Build from source
 If you have problems from NPM or just want to build from source follow these steps.
 
@@ -66,6 +70,9 @@ and then install using:
 ```bash
 $ CMAKE_LIBRARY_PATH=$(node -e "require('nan')") npm i -g .
 ```
+
+#### "There is no Visual C++ compiler installed. Install Visual C++ Build Toolset or Visual Studio."
+Update your CMake to the latest version. Specifically 3.x
 
 ---
 
