@@ -2,7 +2,7 @@
 - **[Installation](https://github.com/vsl-lang/VSL/wiki/Installation)**
 - **[Usage](https://github.com/vsl-lang/VSL/wiki/Usage)**
   - [Build System](https://github.com/vsl-lang/VSL/wiki/Build-System)
-- **[WASM (WebAssembly)](https://github.com/vsl-lang/VSL/wiki/Build-System)**
+- **[WASM (WebAssembly)](https://github.com/vsl-lang/VSL/wiki/WASM)**
 - **[The Basics](https://github.com/vsl-lang/VSL/wiki/The-Basics)**
 - **[Your First Program](https://github.com/vsl-lang/VSL/wiki/First-Program)**
 - **Features**
