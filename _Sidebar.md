@@ -11,3 +11,4 @@
 - **Advanced Details**
   - [Entry Points](https://github.com/vsl-lang/VSL/wiki/Entry-Points)
 - **[C Interoperability](https://github.com/vsl-lang/VSL/wiki/C-Interoperability)**
+- **[Common Errors](https://github.com/vsl-lang/VSL/wiki/Common-Errors)**
