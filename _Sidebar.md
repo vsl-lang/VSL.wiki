@@ -8,6 +8,7 @@
 - **Features**
   - [Functions](https://github.com/vsl-lang/VSL/wiki/Functions)
   - [Annotations](https://github.com/vsl-lang/VSL/wiki/Annotations)
+- **[Modules](https://github.com/vsl-lang/VSL/wiki/Modules)**
 - **Advanced Details**
   - [Entry Points](https://github.com/vsl-lang/VSL/wiki/Entry-Points)
 - **[C Interoperability](https://github.com/vsl-lang/VSL/wiki/C-Interoperability)**
