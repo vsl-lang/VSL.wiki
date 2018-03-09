@@ -62,4 +62,20 @@ description: Does foo and bar  # This is a brief one-sentence overview of your p
 version: 1.0.0                 # This specifies the version of the project. VSL uses semver.
 
 stdlib: libvsl                 # Options include:
+                               #  - none: no stdlib will be loaded
+                               #  - name: in this case the provided name will be the name of the module to use as the stdlib
+
+target: native                # What VSL should compile to. Use `vsl build --targets` for more information.
+
+sources:                      # List of VSL source files. You can use globs
+ - source.vsl
+
+linkerArgs:                   # A list of arguments to the linker. Generally `ld`. You probably don't want to use this since you'll have difficulty finding cross-platform linkage steps.
+ - ...
+
+bindgen:                      # This uses `vsl bindgen` in the build-process which allows seamless integration with C-based libraries. You can provide a list of headers to use.
+ - header: ...                # The path to the header file
+   prefix: ...                # Some C libraries have a prefix. This specifies a list of prefixes to remove.
+   name: ...                  # If provided, the header will not be globally imported. This specifies the `import` name
+   autolink: ...              # If provided, the linker will be passed this value using `-l`
 ```
