@@ -1,5 +1,12 @@
 This page contains a list of various errors emitted by the VSL compiler you may get. Some of these don't have a specific solution. 
 
+## Linker Not Found
+The VSL compiler will automatically link your program with the appropriate libraries. In order to this VSL must identify the system compiler. By default VSL will use other compiler toolchains such as `clang`, `gcc`. If none of these are available VSL will attempt to use `ld` and locate a crt0. If a linker could not be found, this will be emitted. Your options are:
+
+ 1. Instead, you can compile to an unlinked object using `vsl build -t obj`
+ 2. Locate your linker and post an [issue]([issue](https://github.com/vsl-lang/VSL/issues/new) specifying your OS, linker name, the absolute path to the linker, and the flags required to run it.
+ 3. Install a linker. You can do this by installing [clang](https://clang.llvm.org/get_started.html) or [gcc](https://gcc.gnu.org/install/). You may need to reference your OS manual for information on how to setup a C toolchain
+ 4. Manually specify a linker using `vsl build --linker <linker executable>`. An example execution is `vsl build --linker ld.lld . -o myapp.out`
 
 ## CRT Not Found
 VSL links with the ['C runtime'](https://en.wikipedia.org/wiki/Crt0) which simply allows a VSL program to start correctly across various platforms. The C-runtime is generally at `/usr/lib/crt{0,1,i}` however if this is not found you will get this error. Your options are:
