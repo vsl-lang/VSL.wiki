@@ -6,7 +6,12 @@
 - **[The Basics](https://github.com/vsl-lang/VSL/wiki/The-Basics)**
 - **[Your First Program](https://github.com/vsl-lang/VSL/wiki/First-Program)**
 - **Features**
+  - [Literals](https://github.com/vsl-lang/VSL/wiki/Literals)
+  - [Objects](https://github.com/vsl-lang/VSL/wiki/Objects)
+  - [Variables](https://github.com/vsl-lang/VSL/wiki/Variables)
   - [Functions](https://github.com/vsl-lang/VSL/wiki/Functions)
+  - [Classes](https://github.com/vsl-lang/VSL/wiki/Classes)
+  - [Interfaces](https://github.com/vsl-lang/VSL/wiki/Interfaces)
   - [Annotations](https://github.com/vsl-lang/VSL/wiki/Annotations)
 - **[Modules](https://github.com/vsl-lang/VSL/wiki/Modules)**
 - **Advanced Details**
