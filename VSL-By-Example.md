@@ -17,9 +17,54 @@ func main() {
 import IO
 
 func main() {
-     put("Enter your name: ")
-     let name = read(.line)
+     let name = prompt("Enter your name: ")
      print("Hello #{name}")
+}
+```
+
+```swift
+func main() {
+    let likesGoats = prompt("Do you like goats: ", type: .boolean)
+    if likesGoats {
+        print("good choice")
+    } else {
+        print("ono :(")
+    }
+}
+```
+
+```swift
+func main() {
+    let array: Int[] = []
+    if let lastItem: Int? = array.lastItem {
+        print("Last item is #{lastItem}")
+    } else {
+        print("No last item in this array")
+    }
+}
+```
+
+```swift
+func randTwoInts(from array: Int[]) -> (Int, Int) {
+    return (array.randomItem(), array.randomItem())
+}
+```
+
+```swift
+func partialAddition(x: Int) -> (Int) -> Int {
+    return (y: Int) => x + y
+}
+
+func main() {
+    let increment = partialAddition(x: 1)
+    let two = increment(1)
+}
+```
+
+```swift
+func main() {
+    let zeroToFour = [0, 1, 2, 3, 4]
+    let oneToFive = zeroToFour.map { ? + 1 }
 }
 ```
 
@@ -61,7 +106,7 @@ class HornedAnimalWithBeard: GoatConvertable {
 }
 ```
 
-```
+```swift
 func sayHi(to goat: Goat) {
     print("Hello #{goat}!")
 }
