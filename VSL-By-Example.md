@@ -63,5 +63,6 @@ class HornedAnimalWithBeard: GoatConvertable {
 
 ```
 func sayHi(to goat: Goat) {
+    print("Hello #{goat}!")
 }
 ```
