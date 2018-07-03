@@ -16,3 +16,31 @@ VSL links with the ['C runtime'](https://en.wikipedia.org/wiki/Crt0) which simpl
     2. If you have `gcc` run: `gcc <object file> -o myexe.out`
  2. Locate your C-runtime and post an [issue](https://github.com/vsl-lang/VSL/issues/new) specifying your OS, OS version, and the location of the C-runtime you have found for your OS
  3. Post an [issue](https://github.com/vsl-lang/VSL/issues/new) with your OS, and the version of the OS, and maybe in a future version, support will be added.
+
+## Cannot use generic parameter in an expression
+VSL generic parameters cannot be used in an expression directly. Instead, take a user-provided value and pass that into a container of that type. Here is an example:
+
+```
+class A<T> {
+    let values: T[]
+    public init() {
+        values[0] = T()
+    }
+}
+
+let a = A<Int>()
+```
+
+instead do something like:
+
+```
+class A<T> {
+    let values: T[] = []
+    func add(value: T) {
+        self.values.append(value)
+    }
+}
+
+let a = A<Int>()
+a.add(value: 0)
+```
