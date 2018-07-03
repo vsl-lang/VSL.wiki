@@ -17,6 +17,28 @@ The `Pointer` class can be subclassed however it does not support dynamic dispat
 let intPtr = Pointer<Int>(to: 1)
 ```
 
+What `init(to:)` will do is heap-allocate the memory for a single `Int` and then will copy `1` to the newly allocated portion of memory. If the parameter is a non-heap allocated struct then the whole struct would be copied. This behavior ensures `init(to:)` will never error. You may also use `init(toUnsafe:)` this will error when obtaining the pointer to a stack-allocated or register value however it therefore also lacks the overhead.
+
+Using `init(to:)` with an object will generate a pointer to the object which is already a pointer:
+
+```
+let animalPtr = Pointer<Animal>(to: animal)
+animal === Animal::animalPtr.dereference()
+```
+
+---
+
+Additionally there is an `init(of:)` which will interpret the pointer value of a given value. An example:
+
+```swift
+let animalPtr = Pointer<Animal>(of: animal)
+assert(animal === Animal::animalPtr) // true
+```
+
+Do note that if you do something such as `Pointer<Int>(of: 0)` this will essentially be the null pointer, doing `Pointer<Int>(of: 0).dereference()` would generally result in a segmentation fault.
+
+---
+
 Pointers are **unsafe** and you must explicitly manage the memory of the contained objects. Additionally, if you used an externally managed reference, be aware that VSL may clean the referenced section of memory. To avoid, this, you may want to unqualified the variable from automatic memory management:
 
 ```swift
