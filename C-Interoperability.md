@@ -21,7 +21,7 @@ What `init(to:)` will do is heap-allocate the memory for a single `Int` and then
 
 Using `init(to:)` with an object will generate a pointer to the object which is already a pointer:
 
-```
+```swift
 let animalPtr = Pointer<Animal>(to: animal)
 animal === Animal::animalPtr.dereference()
 ```
