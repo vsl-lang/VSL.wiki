@@ -76,7 +76,7 @@ if this does _not_ fix it, check if the LLVM CMake directory exists:
 type $(llvm-config --cmakedir)
 ```
 
-if it does not exist
+if it does not exist then you probably should rebuild LLVM. Recommended to reference the [LLVM build guide for VSL](https://github.com/vsl-lang/VSL/wiki/building-LLVM).
 
 #### I get nan.h: no such file or directory
 If you cannot locate `nan.h`, run:
