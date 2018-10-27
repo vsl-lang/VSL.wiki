@@ -56,6 +56,28 @@ $ rm -rf node_modules
 $ npm install
 ```
 
+#### Could not find a package configuration file provided by LLVM
+If when building you get a message similar to:
+
+```
+CMake Error at CMakeLists.txt:6 (find_package):
+  Could not find a package configuration file provided by "LLVM"
+```
+
+that means CMake cannot find the LLVM cmake files. If you have LLVM properly installed this can be fixed using:
+
+```bash
+export LLVM_DIR=$(llvm-config --cmakedir)
+```
+
+if this does _not_ fix it, check if the LLVM CMake directory exists:
+
+```bash
+type $(llvm-config --cmakedir)
+```
+
+if it does not exist
+
 #### I get nan.h: no such file or directory
 If you cannot locate `nan.h`, run:
 
