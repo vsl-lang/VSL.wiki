@@ -21,5 +21,5 @@
   - [Node.js API](https://github.com/vsl-lang/VSL/wiki/Node-API)
 - **Interop**
   - **[C Interoperability](https://github.com/vsl-lang/VSL/wiki/C-Interoperability)**
-  - **[Node.js Interoperability](https://github.com/vsl-lang/VSL/wiki/Node-Interoperability)**
+  - **[Node.js Interoperability](https://github.com/vsl-lang/VSL/wiki/Node.js-Interoperability)**
 - **[Common Errors](https://github.com/vsl-lang/VSL/wiki/Common-Errors)**
