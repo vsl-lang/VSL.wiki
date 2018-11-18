@@ -29,13 +29,6 @@ vslBool.toNumber();
 vslBool.toArrayBuffer();
 ```
 
-```js
-let vslArray = VSL.Array.from([ vslString1, vslString2, vslString3 ]); // Should be same types else undefined behavior
-vslArray.getLength(); // Returns VSL.Number
-vslArray.toBuffer();
-vslArray.toArray();
-vslArray.toArrayBuffer();
-```
 
 ## Usage in VSL
 The easiest way to unwrap these objects is then by a bit case:
