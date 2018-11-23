@@ -1,7 +1,7 @@
 VSL is can range from easy to install to more difficult depending on your OS. You _must_ have the following installed:
 
  - Node.js >= 6.11
- - LLVM >= 4.0 [see recommended LLVM build instructions](https://github.com/vsl-lang/VSL/wiki/building-LLVM). LLVM binaries should be exposed in PATH
+ - LLVM >= 7.0 [see recommended LLVM build instructions](https://github.com/vsl-lang/VSL/wiki/building-LLVM). LLVM binaries should be exposed in PATH. Earlier versions _may_ work but they are untested.
  - Any linker (like `ld`) or C toolchain (preferred, like `clang`)
  - CMake >= 3.0
 
