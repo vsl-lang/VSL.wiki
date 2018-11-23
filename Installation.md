@@ -2,7 +2,7 @@ VSL is can range from easy to install to more difficult depending on your OS. Yo
 
  - Node.js >= 6.11
  - LLVM >= 7.0 [see recommended LLVM build instructions](https://github.com/vsl-lang/VSL/wiki/building-LLVM). LLVM binaries should be exposed in PATH. Earlier versions _may_ work but they are untested.
- - Any linker (like `ld`) or C toolchain (preferred, like `clang`)
+ - Any linker (like `ld`) or C toolchain (preferred, like `clang` or `gcc`)
  - CMake >= 3.0
 
 For WebAssembly support, you must have:
