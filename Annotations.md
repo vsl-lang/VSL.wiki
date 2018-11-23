@@ -37,7 +37,7 @@ The following is an exhaustive list of all annotations.
 |:----:|:---------:|:---------:|:------------|
 | `@backend` | identifier | Function, Class | This specifies that a given class or function should only be visible to a certain backend. This allows for backend-specific code. An example is a function declared `@backend(js) func f() { ... }` would be invisible to the LLVM compiler. |
 | `@dynamic` | boolean | Class | This specifies if a class should or should not engage in dynamic dispatch. This is useful when you must ensure a specific bit-layout or ABI. |
-| `@inline` | none | Function | Specifies a function should _always_ be inlined. This does not work with recursive functions. Useful applications are operators |
+| `@inline` | `always` | Function | Specifies a function should be inlined. This probably won't work with recursive functions. Useful applications are operators. If the `always` parameter is passed then the function will be forced to be inlined. |
 | `@primitive` | `String \| ByteSequence \| Boolean \| Integer \| FloatingPoint \| Regex` | Class | This specifies a given literal can be used with the class. For example specifying `@primitive(Integer)` would mean that `let a: T = 1` would work. This internally `bitcast`s the type to the target type.  |
 
 ### Internal Annotations
