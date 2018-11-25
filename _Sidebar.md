@@ -7,7 +7,7 @@
 - **[WASM (WebAssembly)](https://github.com/vsl-lang/VSL/wiki/WASM)**
 - **[The Basics](https://github.com/vsl-lang/VSL/wiki/The-Basics)**
 - **[Your First Program](https://github.com/vsl-lang/VSL/wiki/First-Program)**
-- **Features**
+- **Syntax**
   - [Literals](https://github.com/vsl-lang/VSL/wiki/Literals)
   - [Objects](https://github.com/vsl-lang/VSL/wiki/Objects)
   - [Variables](https://github.com/vsl-lang/VSL/wiki/Variables)
@@ -15,6 +15,8 @@
   - [Classes](https://github.com/vsl-lang/VSL/wiki/Classes)
   - [Interfaces](https://github.com/vsl-lang/VSL/wiki/Interfaces)
   - [Annotations](https://github.com/vsl-lang/VSL/wiki/Annotations)
+- **Concepts**
+  - [Inheritance](https://github.com/vsl-lang/VSL/wiki/Inheritance)
 - **[Modules](https://github.com/vsl-lang/VSL/wiki/Modules)**
 - **Advanced Details**
   - [Entry Points](https://github.com/vsl-lang/VSL/wiki/Entry-Points)
