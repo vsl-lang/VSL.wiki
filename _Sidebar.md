@@ -1,4 +1,4 @@
-- **[Introduction](https://github.com/vsl-lang/VSL/wiki/Introduction)**
+- **[Introduction](https://github.com/vsl-lang/VSL/wiki)**
 - **[Installation](https://github.com/vsl-lang/VSL/wiki/Installation)**
   - [Building LLVM](https://github.com/vsl-lang/VSL/wiki/building-LLVM)
 - **[VSL By Example](https://github.com/vsl-lang/VSL/wiki/VSL-By-Example)**
