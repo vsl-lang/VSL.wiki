@@ -17,6 +17,16 @@ VSL links with the ['C runtime'](https://en.wikipedia.org/wiki/Crt0) which simpl
  2. Locate your C-runtime and post an [issue](https://github.com/vsl-lang/VSL/issues/new) specifying your OS, OS version, and the location of the C-runtime you have found for your OS
  3. Post an [issue](https://github.com/vsl-lang/VSL/issues/new) with your OS, and the version of the OS, and maybe in a future version, support will be added.
 
+## `Intrinsic has incorrect argument type!`
+If your error looks something like:
+
+```
+Intrinsic has incorrect argument type!
+void (i8*, i8*, i64, i1)* @llvm.memcpy.p0i8.p0i8.i64
+```
+
+this means your LLVM needs to be updated. VSL works with LLVM 7.0+, we recommend referencing VSL's [recommended LLVM installation](https://github.com/vsl-lang/VSL/wiki/building-LLVM)
+
 ## Cannot use generic parameter in an expression
 VSL generic parameters cannot be used in an expression directly. Instead, take a user-provided value and pass that into a container of that type. Here is an example:
 
