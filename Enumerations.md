@@ -43,7 +43,8 @@ switch planet {
 
 For more information reference the section on [switch statements](https://github.com/vsl-lang/VSL/wiki/Switches).
 
-### Enumeration Constructors
+<!-- This were removed in a beta pre-release. -->
+<!-- ### Enumeration Constructors
 Enumerations have an initializer in the form of `init(value: T)` where `T` is the type of enumeration. This essentially echos the parameter but you can use it to form delegating initializers.
 
 ```swift
@@ -64,4 +65,4 @@ enum Planet {
 }
 ```
 
-Now this seems really verbose and it is admittedly. Static functions instead are therefore recommended but inits are still useful in the case you add fields to your enumeration.
+Now this seems really verbose and it is admittedly. Static functions instead are therefore recommended but inits are still useful in the case you add fields to your enumeration. -->
