@@ -14,6 +14,7 @@
   - [Classes](https://github.com/vsl-lang/VSL/wiki/Classes)
   - [Enumerations](https://github.com/vsl-lang/VSL/wiki/Enumerations)
   - [Interfaces](https://github.com/vsl-lang/VSL/wiki/Interfaces)
+  - [Switches](https://github.com/vsl-lang/VSL/wiki/Switches)
   - [Annotations](https://github.com/vsl-lang/VSL/wiki/Annotations)
 - **Concepts**
   - [Inheritance](https://github.com/vsl-lang/VSL/wiki/Inheritance)
