@@ -3,12 +3,13 @@ VSL is can range from easy to install to more difficult depending on your OS.
 ## 1. Dependencies
 Ensure you have the following dependencies:
 
-| Name     | Version | Notes |
-|----------|---------|-------|
-| Node.js  | >= 6.11 |       |
-| CMake    | >= 3.0  | CMake is also needed to build LLVM. | 
-| LLVM     | >= 7.0  | [see recommended LLVM build instructions](https://github.com/vsl-lang/VSL/wiki/building-LLVM). LLVM binaries should be exposed in PATH. |
-| Linker   |         | any linker (like `ld`) or C toolchain (preferred, like `clang` or `gcc`)
+| Name     | Version  | Notes |
+|----------|----------|-------|
+| Node.js  | >= 6.11  |       |
+| Git      | >= 1.6.6 |       |
+| CMake    | >= 3.0   | CMake is also needed to build LLVM. | 
+| LLVM     | >= 7.0   | [see recommended LLVM build instructions](https://github.com/vsl-lang/VSL/wiki/building-LLVM). LLVM binaries should be exposed in PATH. |
+| Linker   |          | any linker (like `ld`) or C toolchain (preferred, like `clang` or `gcc`)
 
 > **Note for macOS**: the LLVM that macOS has by default is **not** compatible. The reason is that the default version does not have the required files to interact with the LLVM C++ API. 
 
@@ -36,6 +37,13 @@ If you have problems from NPM or just want to build from source follow these ste
  2. `npm install`
  3. If there is no `lib` directory, run `npm build`
 
+or for you who wish to copy+paste into your terminal:
+
+```bash
+git clone --recursive https://github.com/vsl-lang/VSL
+cd VSL
+npm install -g
+```
 
 ## 3. Resolving installation issues
 You may encounter a number of issues during installation. See if any of the below help fix your issue. Otherwise, leave an issue.
