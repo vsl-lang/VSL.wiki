@@ -42,6 +42,7 @@ or for you who wish to copy+paste into your terminal:
 ```bash
 git clone --recursive https://github.com/vsl-lang/VSL
 cd VSL
+npm install
 npm install -g
 ```
 
