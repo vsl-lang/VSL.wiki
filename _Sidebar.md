@@ -11,6 +11,7 @@
   - [Literals](https://github.com/vsl-lang/VSL/wiki/Literals)
   - [Variables](https://github.com/vsl-lang/VSL/wiki/Variables)
   - [Functions](https://github.com/vsl-lang/VSL/wiki/Functions)
+  - [Preprocessor Functions](https://github.com/vsl-lang/VSL/wiki/Preprocessor-Functions)
   - [Classes](https://github.com/vsl-lang/VSL/wiki/Classes)
   - [Enumerations](https://github.com/vsl-lang/VSL/wiki/Enumerations)
   - [Interfaces](https://github.com/vsl-lang/VSL/wiki/Interfaces)
