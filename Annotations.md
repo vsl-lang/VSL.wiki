@@ -47,6 +47,8 @@ These annotations are for internal use and may be removed or modified at any tim
 |:----:|:---------:|:---------:|:------------|
 |`@mock`| see below | Class | This specifies that a type should use a compiler-primitive. See below for the possible values this can take |
 |`@booleanProvider`| none | Class | Only one type per compilation index should have this annotation. Specifies boolean as the type expected in boolean-based items e.g. `if` |
+|`@staticEnumProvider`| none | Class | Specifies which type static enumerations should be internally backed by. Must be an internal type and only one per compilation index. |
+|`@manifestAsRoot` | none | Class | Specifies which class should act as the 'root' class. All contents are ignored merely the identifier and scope are noted. Only one per compilation index |
 
 #### Mock Type Values (LLVM)
 
