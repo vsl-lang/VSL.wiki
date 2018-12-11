@@ -19,4 +19,4 @@ You can prepend the following modifiers to your class statement to modify access
 | `private`       | Yes       | No          | No               |
 
 ## Internal Structure
-VSL specifies that the fields of a class will be generated in-order without prefixes. This minimizes overhead and allows for easier ABI compatibilities however in cases of dynamic dispatch, certain fields may be appended to help identify v-tables and methods.
+VSL specifies that the fields of a class will be generated in-order. This minimizes overhead and allows for easier ABI compatibilities however in cases of dynamic dispatch, certain fields may be appended to quicken dynamic dispatch. The only item that may be prefixed is the V-table. If you which to be sure about the internal ABI specify the `@dynamic` attribute. See more about this in the attributes section
