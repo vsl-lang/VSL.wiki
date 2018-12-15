@@ -82,7 +82,7 @@ export LLVM_DIR=$(llvm-config --cmakedir)
 if this does _not_ fix it, check if the LLVM CMake directory exists:
 
 ```bash
-type $(llvm-config --cmakedir)
+file $(llvm-config --cmakedir)
 ```
 
 if it does not exist then you probably should rebuild LLVM. This is because your current LLVM installation does not have CMake files, this often happens on systems which have their own version of LLVM (eg macOS) or with certain package managers. To fix this, the best way is to rebuild LLVM. Recommended to reference the [LLVM build guide for VSL](https://github.com/vsl-lang/VSL/wiki/building-LLVM).
