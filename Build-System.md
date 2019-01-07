@@ -1,0 +1,23 @@
+The VSL build system is modular designed to be able to process modules, snippets, and files while also being able to act as a full compiler toolchain. With these behaviors, the VSL build system serves as a complete toolchain being able to link and compile all in one command.
+
+Compilation behavior can be specified on the command line but more flexibility and features are available through a `module.yml` which allows module-level compilation.
+
+> **Note:** Prefer `vsl build` over `vsl`: VSL is designed to be compiled and running the interpreter can be slow 
+
+## Compilation Process
+As an overview of the compilation process. VSL spawns helper processes and generates temporary files while compiling. VSL temporary files are prefixed `.vsl-temp` and can be removed from a directory using `vsl clean`. VSL should automatically clean all temporary files after compilation.
+
+### Target-specific compilation
+Depending on a specific target, VSL also supports more specific building. For example, to build for WASM, certain other files need to be build. Custom target builds can be specified using the `-t`/`--target` tag which also automatically sets the triple (`-T`/`--triple`).
+
+## Compilation Speed
+The bulk of the VSL compilation is in parsing, AST processing, and code generation. Parsing and AST processing are heavily algorithmic processes and are relatively fast due to runtime optimization by the V8 JIT however you may experience slow compilation times. You can build using the `--pref-breakdown` to identify how long the transformation and analysis passes take. Additionally add the flags `-S -O 0` (note emits a bytecode not an executable) to disable all other parts of the toolchain and to identify if VSL is the actual bottleneck.
+
+The slowest part of VSL compilation is the parsing stage. The VSL grammar is context-sensitive and therefore in certain cases can have some rather scary time complexities. For this purpose VSL attempts to concurrently parse files but this can still be slow in modules with large amounts of files.
+
+In cases where there are a large amount of files in a module which need compilation, VSL supports a parsing compilation server which spawns and forks parsing workers which parse and marshal the AST and return it to the main compilation thread. This allows for greater throughput and CPU utilization during parsing. That said, the other parts of the compilation process cannot be parallelized due to constraints which would induce more overhead to work around than would be gained through parallelism.
+
+## Linkage
+In order to combine VSL sources with OS and system libraries, VSL needs to use a linker. Generally VSL will prefer to use the C-toolchain linker such as `clang` or `gcc` however VSL can also use `ld` or `lld`.
+
+In the case VSL directly uses the system linker, it would need to locate the system 'crt'. The 'crt' resolves system differences in accessing process arguments and calling the main() and initialization functions.
