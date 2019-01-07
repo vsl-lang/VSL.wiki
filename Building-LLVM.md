@@ -28,6 +28,7 @@ Hopefully this isn't out of date by the time you are reading this:
     cmake .. -DLLVM_EXPERIMENTAL_TARGETS_TO_BUILD=WebAssembly
     ```
      - macOS users: add `-GXcode` flag for parallel builds with Xcode installed
+     - consider: adding `-DCMAKE_BUILD_TYPE=Release` to do a 'release' build of LLVM which may provide better errors in case of internal compiler errors.
  1. To build run:
     ```bash
     cmake --build .
