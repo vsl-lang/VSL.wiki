@@ -16,7 +16,9 @@ Ensure you have the following dependencies:
 ### 1.1 WASM Dependencies
 For WebAssembly support, you must have:
 
- - Binaryen (https://github.com/WebAssembly/binaryen). binaries exposed to PATH
+| Name     | Version  | Notes |
+|----------|----------|-------|
+| lld      |          | ([[lld]](https://lld.llvm.org/WebAssembly.html)). It is recommended to install this by manually building LLVM; see recommended LLVM build instructions](https://github.com/vsl-lang/VSL/wiki/building-LLVM) |
 
 ## 2. Installation
 VSL has a few ways to install once you have the dependencies.
