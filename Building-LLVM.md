@@ -11,20 +11,24 @@ These instructions are for macOS/Linux but shouldn't be too much different for y
 Hopefully this isn't out of date by the time you are reading this:
 
  1. Download the [LLVM source code](http://releases.llvm.org/download.html). VSL should support the latest LLVM version at all times but 7.0.0 is what was tested on when this was written. Untar it however you want.
+    ```bash
+    svn co http://llvm.org/svn/llvm-project/llvm/trunk llvm
+    ```
  2. Navigate to the source directory
- 3. Run the following steps:
+ 3. Navigate to the `tools` directory 
+ 4. Run the following steps:
     ```bash
     mkdir build
     cd build
     cmake .. -DLLVM_EXPERIMENTAL_TARGETS_TO_BUILD=WebAssembly
     ```
      - macOS users: add `-GXcode` flag for parallel builds with Xcode installed
- 4. To build run:
+ 5. To build run:
     ```bash
     cmake --build .
     ```
      - note: this will take long time and lots of CPU
- 5. To install, then run the following:
+ 6. To install, then run the following:
     ```bash
     cmake --build . --target install
     ```
