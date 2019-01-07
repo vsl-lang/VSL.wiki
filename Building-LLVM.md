@@ -15,7 +15,7 @@ Hopefully this isn't out of date by the time you are reading this:
     svn co http://llvm.org/svn/llvm-project/llvm/trunk llvm
     cd llvm
     ```
- 1. Clone the lld linker ([[svn link]](http://llvm.org/svn/llvm-project/lld/trunk)) in the `tools` directory
+ 1. **(Optional**, recommended for WASM**)** Clone the lld linker ([[svn link]](http://llvm.org/svn/llvm-project/lld/trunk)) in the `tools` directory
     ```
     cd tools
     svn co http://llvm.org/svn/llvm-project/lld/trunk lld
