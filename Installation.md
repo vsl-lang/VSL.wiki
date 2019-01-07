@@ -18,7 +18,7 @@ For WebAssembly support, you must have:
 
 | Name     | Version  | Notes |
 |----------|----------|-------|
-| lld      |          | ([[lld]](https://lld.llvm.org/WebAssembly.html)). It is recommended to install this by manually building LLVM; see recommended LLVM build instructions](https://github.com/vsl-lang/VSL/wiki/building-LLVM) |
+| lld      |          | ([[lld]](https://lld.llvm.org/WebAssembly.html)). It is recommended to install this by manually building LLVM; [see recommended LLVM build instructions](https://github.com/vsl-lang/VSL/wiki/building-LLVM) |
 
 ## 2. Installation
 VSL has a few ways to install once you have the dependencies.
