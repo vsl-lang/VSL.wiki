@@ -1,8 +1,9 @@
 VSL has native WASM support. That said, WASM has certain requirements and dependencies. As stated on the installation page, you must have:
 
- - Binaryen (https://github.com/WebAssembly/binaryen)
- - LLVM (with WASM)
+ - LLVM (with WASM built)
+ - LLD (the LLVM linker)
 
+To ensure you correctly have all dependencies it is _highly_ recommended to follow the [Recommended LLVM build steps](https://github.com/vsl-lang/VSL/wiki/Building-LLVM)
 
 ## Ensuring WASM-compatible installation
 To ensure your VSL installation and dependencies support WASM run the following:
@@ -12,6 +13,14 @@ llc -version
 ```
 
 and see if there is a `wasm32` entry. If not, you need to build LLVM with WASM support using the `-DLLVM_EXPERIMENTAL_TARGETS_TO_BUILD=WebAssembly` flag.
+
+---
+
+Also check if LLD exists:
+
+```bash
+type lld
+```
 
 ## Compiling for WASM
 Compiling for WASM is easy. Using `vsl build` we can specify the `wasm` target, let's take a `test.vsl` with the following contents:
