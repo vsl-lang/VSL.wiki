@@ -98,3 +98,5 @@ Event.when document.findElement(id: "goat").clicked {
     // ... code
 }
 ```
+
+Direct DOM bindings are available in `DOM` package. 
