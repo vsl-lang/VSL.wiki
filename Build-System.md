@@ -25,6 +25,21 @@ In cases where there are a large amount of files in a module which need compilat
 
 A compilation server can be started using `vsl parser-server` which logs to STDOUT and STDERR. The compilation server serializes and deserializes using the VSL `ASTSerializer` class. The compilation server runs as a TCP server messaging a string. Response starts with `0x00` indicating that the compilation was successful followed by the encoded AST. If the Response ends with `0x01` this indicates that an error occurred and it is available by deserializing the following message to a `VSL.ParserError`. Message content is compressed using lz4.
 
+### Examples
+Starting a parsing server
+
+```bash
+$ vsl parser-server > log.out
+vsl (2525-01-01T00:00:00.000Z): Starting on port 8752
+vsl (2525-01-01T00:00:00.001Z): Server started at TCP [::]:8752 over IPv6
+```
+
+Compiling with cache and a parser server
+
+```bash
+$ vsl build <files> -c cache -P [::]:8752
+```
+
 ## Linkage
 In order to combine VSL sources with OS and system libraries, VSL needs to use a linker. Generally VSL will prefer to use the C-toolchain linker such as `clang` or `gcc` however VSL can also use `ld` or `lld`.
 
