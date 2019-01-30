@@ -40,6 +40,9 @@ Compiling with cache and a parser server
 $ vsl build <files> -c cache -P [::]:8752
 ```
 
+## Bindgens
+Please reference the [bindgen](https://github.com/vsl-lang/VSL/wiki/Bindgens) section for information on this topic.
+
 ## Linkage
 In order to combine VSL sources with OS and system libraries, VSL needs to use a linker. Generally VSL will prefer to use the C-toolchain linker such as `clang` or `gcc` however VSL can also use `ld` or `lld`.
 
