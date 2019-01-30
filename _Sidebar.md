@@ -4,9 +4,9 @@
 - **[VSL By Example](https://github.com/vsl-lang/VSL/wiki/VSL-By-Example)**
 - **[Usage](https://github.com/vsl-lang/VSL/wiki/Usage)**
   - [Build System](https://github.com/vsl-lang/VSL/wiki/Build-System)
-  - **[Bindgens](https://github.com/vsl-lang/VSL/wiki/Bindgens)**
+  - [Bindgens](https://github.com/vsl-lang/VSL/wiki/Bindgens)
 - **[WASM (WebAssembly)](https://github.com/vsl-lang/VSL/wiki/WASM)**
-  - **[WASM Bindgen](https://github.com/vsl-lang/VSL/wiki/WASM-Bindgen)**
+  - [WASM Bindgen](https://github.com/vsl-lang/VSL/wiki/WASM-Bindgen)
 - **[The Basics](https://github.com/vsl-lang/VSL/wiki/The-Basics)**
 - **[Your First Program](https://github.com/vsl-lang/VSL/wiki/First-Program)**
 - **Syntax**
