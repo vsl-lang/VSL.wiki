@@ -87,16 +87,23 @@ This is a (very) important thing to be able to do. VSL offers a `Web` library of
 
 Take a look at the same code in JS and VSL:
 
+JS:
 ```js
 document.getElementById("goat").addEventListener('click', () => {
     // ... code
 });
 ```
 
+VSL (DOM):
+```swift
+document.getElementById("goat").addEventListener("click", { event:
+    // ... code
+})
+```
+
+VSL (Web):
 ```swift
 Event.when document.findElement(id: "goat").clicked {
     // ... code
 }
 ```
-
-Direct DOM bindings are available in `DOM` package. 
