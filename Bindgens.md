@@ -1,0 +1,1 @@
+VSL compiles to a variety of targets and given that large amounts of codebases are already written in other languages, it's important for VSL to be able to interact with these. For this purpose the VSL compiler toolchain supports 'bindgens' which are tools which allow native VSL code to interact with code in other languages
