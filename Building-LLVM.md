@@ -5,7 +5,7 @@ These instructions are for macOS/Linux but shouldn't be too much different for y
 ## Dependencies
 
  - CMake
- - [dependencies LLVM specifies](https://llvm.org/docs/GettingStarted.html#requirements)
+ - [dependencies LLVM specifies](https://llvm.org/docs/GettingStarted.html#software)
 
 ## Installation Process
 Hopefully this isn't out of date by the time you are reading this:
