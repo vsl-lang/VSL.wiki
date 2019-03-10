@@ -4,7 +4,7 @@ These instructions are for macOS/Linux but shouldn't be too much different for y
 
 ## Dependencies
 
- - CMake
+ - CMake (needed to build LLVM and the VSL executable itself)
  - [dependencies LLVM specifies](https://llvm.org/docs/GettingStarted.html#software)
 
 ## Installation Process
