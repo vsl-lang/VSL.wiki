@@ -10,7 +10,7 @@ These instructions are for macOS/Linux but shouldn't be too much different for y
 ## Installation Process
 Hopefully this isn't out of date by the time you are reading this:
 
- 1. Download the [LLVM source code](http://releases.llvm.org/download.html). VSL should support the latest LLVM version at all times but 7.0.0 is what was tested on when this was written. You can also clone the latest from SVN. Navigate inside the directory
+ 1. Download the [LLVM source code](http://releases.llvm.org/download.html). VSL should support the latest LLVM version at all times (last tested on v9.0.0). You can also clone the latest from SVN. Navigate inside the directory
     ```bash
     svn co http://llvm.org/svn/llvm-project/llvm/trunk llvm
     cd llvm
