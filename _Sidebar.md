@@ -24,6 +24,7 @@
 - **[Modules](https://github.com/vsl-lang/VSL/wiki/Modules)**
 - **Advanced Details**
   - [Entry Points](https://github.com/vsl-lang/VSL/wiki/Entry-Points)
+  - [Memory Management](https://github.com/vsl-lang/VSL/wiki/Memory-Management)
   - [Node.js API](https://github.com/vsl-lang/VSL/wiki/Node-API)
 - **Interop**
   - **[C Interoperability](https://github.com/vsl-lang/VSL/wiki/C-Interoperability)**
