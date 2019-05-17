@@ -5,6 +5,7 @@
 - **[Usage](https://github.com/vsl-lang/VSL/wiki/Usage)**
   - [Build System](https://github.com/vsl-lang/VSL/wiki/Build-System)
   - [Bindgens](https://github.com/vsl-lang/VSL/wiki/Bindgens)
+  - [CI](https://github.com/vsl-lang/VSL/wiki/CI)
 - **[WASM (WebAssembly)](https://github.com/vsl-lang/VSL/wiki/WASM)**
   - [WASM Bindgen](https://github.com/vsl-lang/VSL/wiki/WASM-Bindgen)
 - **[The Basics](https://github.com/vsl-lang/VSL/wiki/The-Basics)**
