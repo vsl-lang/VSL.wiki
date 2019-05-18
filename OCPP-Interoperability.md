@@ -1,0 +1,3 @@
+Using the [VSL O-C++ Bindgen](https://github.com/vsl-lang/vsl-objc-bindgen) you can generate complex class bindings for Objective-C and C++ classes. This tool is pretty complex to use so if you are interested in using I recommend looking at the project's github for information.
+
+Eventually this will be added to the natively supported bindgens so you can use it as part of your build process but that's still a ways away.
