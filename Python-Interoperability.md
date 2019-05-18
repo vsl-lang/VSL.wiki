@@ -15,5 +15,5 @@ const nums2 = npArray + 2
 
 print(nums2) // array([2, 3, 4])
 
-const vslArray: Int[]? = nums2.toArray()
+const vslArray = nums2.toArray(elements: .int)
 ```
