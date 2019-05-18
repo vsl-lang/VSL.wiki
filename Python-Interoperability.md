@@ -15,5 +15,7 @@ const nums2 = npArray + 2
 
 print(nums2) // array([2, 3, 4])
 
-const vslArray: Int[]? = nums2.toArray(elements: .int)
+const vslArray: Int[] = nums2.toArray(elements: .int)
 ```
+
+This requires a standard python environment (configurable using `PythonDispatch`) and is generally configurable for embedded environments. This mostly abandons type safety however since runtime errors will be thrown if attempting to access a non-existent element.
