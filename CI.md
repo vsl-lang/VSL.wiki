@@ -9,9 +9,8 @@ apt:
     - llvm-toolchain-trusty-7
     - clang-7.0
 
-# Use VSL supported node.js
+# VSL is written in node
 language: node_js
-node_js: 10
 
 # Install VSL
 install:
