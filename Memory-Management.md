@@ -36,6 +36,7 @@ As you can see in this example a number of objects are created (the Factor objec
 
 A complex case? Okay so that was a simple case but what about in concurrent applications that have large data structures representing large and complex objects (views for example?)
 
+```swift
 class Application {
     let primaryView: View = View(forApp: self)
     let interactor: Interactor = Interactor(forView: self.primaryView)
@@ -44,5 +45,6 @@ class Application {
          subview.previousView = self.primaryView
          self.primaryView = subView
 }
+```
 
 As you can see there are multiple relationships here (where the interactor has a weak relation to the app) and certain items update dynamically. If view or a property of it is retained then it will prevent it from being freed. As a result the optimizer can tie the lifetime of probabilistically unmodified objects (interactor) to a static cleanup with the application lifetime however in the situation it can then be tied to subview. This essentially implements a static way of doing what a reference count would normally do. 
