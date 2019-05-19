@@ -54,3 +54,19 @@ class A<T> {
 let a = A<Int>()
 a.add(value: 0)
 ```
+
+---
+
+### "Tail of property is dynamic"
+If you get an error like:
+
+```swift
+Compiler Error: Tail of property is dynamic field but it was never compiled.
+
+      120 |     private func convertToPhysicalIndex(index: Int) -> Int {
+      121 |         if index < 0 {
+    > 122 |             return self.length + index
+          |                         ^^^^^^
+```
+
+then that means there is an internal compiler error. To resolve this, identify what expression is calling the generic method from which the error is thrown. Then leave an issue with as much detail and a reproducible example of the error and it will attempt to be fixed.
