@@ -6,8 +6,7 @@
 
 <p align="center">
   <p align="center">
-    <a href="https://staging.vihan.org/VSL/app">Website</a> &mdash;
-    <a href="https://staging.vihan.org/VSL/docs">Documentation</a>
+    <a href="https://docs.vsl.vihan.org/">API Documentation</a>
   </p>
   <p align="center">
     Versatile Scripting Language
