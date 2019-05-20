@@ -6,7 +6,7 @@
 
 <p align="center">
   <p align="center">
-    <a href="https://docs.vsl.vihan.org/">API Documentation</a>
+    <a href="http://docs.vsl.vihan.org/">API Documentation</a>
   </p>
   <p align="center">
     Versatile Scripting Language
