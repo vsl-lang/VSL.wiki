@@ -30,7 +30,7 @@ this means your LLVM needs to be updated. VSL works with LLVM 7.0+, we recommend
 ## Cannot use generic parameter in an expression
 VSL generic parameters cannot be used in an expression directly. Instead, take a user-provided value and pass that into a container of that type. Here is an example:
 
-```
+```swift
 class A<T> {
     let values: T[]
     public init() {
@@ -43,7 +43,7 @@ let a = A<Int>()
 
 instead do something like:
 
-```
+```swift
 class A<T> {
     let values: T[] = []
     func add(value: T) {
