@@ -5,6 +5,9 @@ func puts(cstring: CString) external(puts);
 ```
 
 ### Pointers
+
+> **Note:** Pointers are **very unsafe**. Any error thrown by pointer faults (e.g. SIGSEGV) cannot be gracefully handled by VSL. For these errors your best bet is to use LLDB to identify which VSL frame throws the error but do note with inlining and function splitting this might be difficult unless optimization is disabled. If the error disappears when optimization disabled, it is likely a concurrency issue.
+
 Pointers are a special class which are not objects and seamlessly compile to C-pointers. This said, they do use generic-syntax, specifically to specify a pointer of a type `T`, you use `Pointer<T>`. An example of a pointer to an integer:
 
 ```swift
