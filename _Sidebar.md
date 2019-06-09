@@ -32,6 +32,6 @@
   - **[C++/Objective-C Interoperability](https://github.com/vsl-lang/VSL/wiki/OCPP-Interoperability)**
   - **[Python Interoperability](https://github.com/vsl-lang/VSL/wiki/Python-Interoperability)**
   - **[Node.js Interoperability](https://github.com/vsl-lang/VSL/wiki/Node.js-Interoperability)**
-- **Development**
+- **VSL Development**
   - **[Adding a new transformation](https://github.com/vsl-lang/VSL/wiki/Adding-a-new-transformation)**
 - **[Common Errors](https://github.com/vsl-lang/VSL/wiki/Common-Errors)**
