@@ -15,12 +15,6 @@ Hopefully this isn't out of date by the time you are reading this:
     git clone --depth 1 https://github.com/llvm/llvm-project.git
     cd llvm-project
     ```
- 1. <strong>(Optional</strong>, recommended for WASM<strong>)</strong> Clone the lld linker ([[svn link]](http://llvm.org/svn/llvm-project/lld/trunk)) in the `tools` directory
-    ```
-    cd tools
-    svn co http://llvm.org/svn/llvm-project/lld/trunk lld
-    cd ..
-    ```
  1. Create a build directory and inside of it run cmake with the LLVM build flags to generate the build files.
     ```bash
     mkdir build
